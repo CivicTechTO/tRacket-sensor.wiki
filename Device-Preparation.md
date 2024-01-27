@@ -1,10 +1,8 @@
-(TODO: update media links once [pcb-bringup](https://github.com/tcsullivan/proj-noisemeter-device/tree/pcb-bringup) is merged)
-
 # Device Preparation
 
 This page will describe the steps required to prepare and program a new device PCB.
 
-![The device PCB](https://raw.githubusercontent.com/tcsullivan/proj-noisemeter-device/pcb-bringup/media/noisemeter.jpg)
+![The device PCB](https://raw.githubusercontent.com/CivicTechTO/proj-noisemeter-device/main/src/esp32c3/media/noisemeter.jpg)
 
 ## Programming connections
 
@@ -27,7 +25,7 @@ Since the ESP32's USB data lines were routed to the USB port, it is possible to 
 
 ### BOOT pin
 
-![BOOT pin diagram](https://raw.githubusercontent.com/tcsullivan/proj-noisemeter-device/pcb-bringup/media/noisemeter-boot.jpg)
+![BOOT pin diagram](https://raw.githubusercontent.com/CivicTechTO/proj-noisemeter-device/main/src/esp32c3/media/noisemeter-boot.jpg)
 
 For the initial USB port programming _**or**_ for any serial header programming, the BOOT pin on J2 must be grounded before the board is powered up. A simple wire will work; you may also prepare a serial header connector that bridges the GND and BOOT pins.
 
