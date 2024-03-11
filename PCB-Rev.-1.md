@@ -1,3 +1,9 @@
+# Description
+
+The first revision of the noisemeter PCB was designed as a prototype that integrates the ESP32 microcontroller and I2S microphone on a single circuit board. As a prototype, extra IO pins were brought out as test pads, two LEDs were included for status and diagnostic indications, and an easy-to-use 0.1" header exposed the ESP32's serial port for programming. The USB data pins were also routed to the USB port in case their functionality was desired.
+
+Five "rev1" boards were initially ordered. Testing proved the design to be effective, leading to the "rev2" board design that followed.
+
 # Device Preparation
 
 This page will describe the steps required to prepare and program a new device PCB.
