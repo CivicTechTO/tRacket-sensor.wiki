@@ -12,4 +12,4 @@ The second revision of the noisemeter PCB refines the prototype design to create
 
 # Device Preparation
 
-TODO - Initial PCBA order has not arrived yet.
+The PCB is simply programmed through its Micro-USB port; follow the repo's [programming instructions](https://github.com/CivicTechTO/proj-noisemeter-device/blob/main/noisemeter-device/README.md). If your computer has trouble recognizing the connected PCB, re-plug the USB cable while grounding TP1 (for example, by shorting TP1 to the USB port's shroud with tweezers or a wire).
